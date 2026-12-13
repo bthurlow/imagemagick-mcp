@@ -1,7 +1,7 @@
 {
   "name": "imagemagick-mcp",
   "version": "0.1.0",
-  "description": "ImageMagick MCP server for content creatives, ad creatives, and web/mobile asset generation",
+  "description": "[Unmaintained: use artificer-mcp] ImageMagick MCP server for content creatives, ad creatives, and web/mobile asset generation",
   "type": "module",
   "bin": {
     "imagemagick-mcp": "./dist/index.js"

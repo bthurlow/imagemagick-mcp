@@ -9,6 +9,15 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-blue)](https://www.typescriptlang.org/)
 [![MCP](https://img.shields.io/badge/MCP-compatible-purple)](https://modelcontextprotocol.io/)
 
+> [!WARNING]
+> **This project is no longer maintained.** All 57 ImageMagick tools now live in [**artificer-mcp**](https://github.com/bthurlow/artificer-mcp), which is actively maintained and published to npm. It also adds image/video/audio generation, FFmpeg post-processing, pluggable storage and creative workflows. The AI features are optional: the ImageMagick tools work without any API keys.
+>
+> ```bash
+> claude mcp add artificer -- npx artificer-mcp
+> ```
+>
+> This repository is kept read-only for reference. Issues and pull requests here won't be addressed; please open them on [artificer-mcp](https://github.com/bthurlow/artificer-mcp/issues).
+
 MCP server for ImageMagick — 57 tools for image processing, content creatives, ad generation, and web/mobile asset management.
 
 Built for the [Model Context Protocol](https://modelcontextprotocol.io/) (MCP). Works with Claude Code, Claude Desktop, Cursor, and any MCP-compatible client.
